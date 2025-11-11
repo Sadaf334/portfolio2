@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Professional Portfolio of Sadaf Fatima - Full-Stack Web Developer">
+  <meta name="keywords" content="Portfolio, Web Developer, Full Stack, HTML, CSS, JavaScript, Projects">
+  <meta name="author" content="Sadaf Fatima">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sadaf Fatima | Professional Portfolio</title>
+
+  <style>
+    /* ===== GLOBAL STYLES ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #f8f9fa;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.3rem;
+    }
+
+    header h3 {
+      font-weight: 400;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-style: italic;
+    }
+
+    header img {
+      border-radius: 50%;
+      margin-top: 1rem;
+      border: 4px solid #fff;
+      transition: transform 0.3s ease;
+    }
+
+    header img:hover {
+      transform: scale(1.05);
+    }
+
+    header figcaption {
+      font-size: 0.9rem;
+      color: #e0e0e0;
+      margin-top: 0.4rem;
+    }
+
+    /* ===== NAVIGATION ===== */
+    nav {
+      background: #343a40;
+      text-align: center;
+      padding: 0.7rem 0;
+    }
+
+    nav ul {
+      list-style: none;
+    }
+
+    nav li {
+      display: inline-block;
+      margin: 0 15px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00d4ff;
+    }
+
+    /* ===== SECTIONS ===== */
+    main {
+      padding: 2rem 10%;
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+      padding: 1.5rem;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      color: #2575fc;
+      border-left: 6px solid #6a11cb;
+      padding-left: 10px;
+      margin-bottom: 1rem;
+    }
+
+    /* ===== TABLE ===== */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 0.8rem;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background: #2575fc;
+      color: #fff;
+    }
+
+    /* ===== SKILLS ===== */
+    progress {
+      width: 80%;
+      height: 18px;
+      appearance: none;
+    }
+
+    progress::-webkit-progress-bar {
+      background-color: #eee;
+      border-radius: 10px;
+    }
+
+    progress::-webkit-progress-value {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      border-radius: 10px;
+    }
+
+    /* ===== PROJECTS ===== */
+    article {
+      margin-bottom: 1.2rem;
+    }
+
+    article h3 {
+      color: #333;
+    }
+
+    details {
+      background: #f1f1f1;
+      border-radius: 6px;
+      padding: 0.8rem;
+      margin-top: 0.5rem;
+    }
+
+    /* ===== EXPERIENCE ===== */
+    #experience ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    #experience li {
+      margin-bottom: 1rem;
+    }
+
+    #experience strong {
+      color: #6a11cb;
+    }
+
+    /* ===== CONTACT ===== */
+    address a {
+      color: #2575fc;
+      text-decoration: none;
+    }
+
+    address a:hover {
+      text-decoration: underline;
+    }
+
+    form {
+      margin-top: 1rem;
+    }
+
+    fieldset {
+      border: 2px solid #2575fc;
+      padding: 1rem;
+      border-radius: 10px;
+    }
+
+    legend {
+      color: #6a11cb;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      transition: border-color 0.3s;
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: #2575fc;
+      outline: none;
+    }
+
+    input[type="submit"] {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    input[type="submit"]:hover {
+      background: linear-gradient(135deg, #2575fc, #6a11cb);
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #343a40;
+      color: #ddd;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+    }
+
+    footer small {
+      color: #aaa;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>Sadaf Fatima</h1>
+    <h3>Full-Stack Web Developer</h3>
+    <p><em>Designing and developing modern, user-focused digital experiences.</em></p>
+
+    <figure>
+      <img src="image.png" alt="Sadaf Fatima" width="150" height="180">
+      <figcaption>Captured Moments — Sadaf Fatima</figcaption>
+    </figure>
+    <hr>
+  </header>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+    <section id="home">
+      <h2>Welcome</h2>
+      <p>Hello! I’m <strong>Sadaf Fatima</strong> — a creative and passionate developer who loves crafting responsive, functional, and visually appealing web applications. I specialize in building complete digital solutions from concept to deployment.</p>
+      <blockquote>
+        “The best way to predict the future is to create it.” — <cite>Peter Drucker</cite>
+      </blockquote>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a <abbr title="Full Stack Developer">FSD</abbr> dedicated to learning new technologies and applying them to solve real-world problems. My approach combines technical expertise with creativity, ensuring a seamless user experience.</p>
+      <aside>
+        <h4>Interests & Hobbies</h4>
+        <ul>
+          <li>Web Design & Development</li>
+          <li>AI and Data Analytics</li>
+          <li>Creative Writing</li>
+          <li>Travel & Photography</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <table border="1" cellspacing="0" cellpadding="5">
+        <thead>
+          <tr>
+            <th>Degree</th>
+            <th>Institution</th>
+            <th>Year</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Bachelor of Computer Science</td>
+            <td>Iqra University</td>
+            <td><time datetime="2026">2026</time></td>
+          </tr>
+          <tr>
+            <td>Web Development Certification</td>
+            <td>Online Bootcamp</td>
+            <td><time datetime="2024">2024</time></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <ul>
+        <li>HTML5, CSS3, JavaScript (ES6+)</li>
+        <li>React.js, Node.js, Express</li>
+        <li>Python, Django, Flask</li>
+        <li>MySQL, MongoDB</li>
+        <li>Git, GitHub, REST APIs</li>
+      </ul>
+      <p>Learning Progress:</p>
+      <p>Front-End Development: <progress value="90" max="100">90%</progress></p>
+      <p>Back-End Development: <progress value="80" max="100">80%</progress></p>
+      <p>Database Management: <progress value="75" max="100">75%</progress></p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article>
+        <h3>1. Personal Portfolio Website</h3>
+        <p>A fully responsive portfolio built with HTML, CSS, and JavaScript to showcase skills and projects.</p>
+        <details>
+          <summary>More Info</summary>
+          <ul>
+            <li>Used semantic HTML and modern layout techniques.</li>
+            <li>Clean, minimal UI emphasizing usability.</li>
+            <li>Optimized for mobile and desktop screens.</li>
+          </ul>
+        </details>
+      </article>
+
+      <article>
+        <h3>2. Task Manager App</h3>
+        <p>An interactive app allowing users to create, update, and manage daily tasks efficiently.</p>
+        <details>
+          <summary>More Info</summary>
+          <ul>
+            <li>Built with Node.js and MongoDB.</li>
+            <li>Includes login and authentication features.</li>
+            <li>Tracks progress and completion statistics.</li>
+          </ul>
+        </details>
+      </article>
+
+      <article>
+        <h3>3. E-Commerce Platform</h3>
+        <p>A dynamic online store with secure checkout, product management, and customer dashboard.</p>
+        <details>
+          <summary>More Info</summary>
+          <ul>
+            <li>Integrated with payment API and order tracking.</li>
+            <li>Includes admin control panel for inventory.</li>
+            <li>Responsive, optimized design for all devices.</li>
+          </ul>
+        </details>
+      </article>
+    </section>
+
+    <section id="experience">
+      <h2>Work Experience</h2>
+      <ul>
+        <li>
+          <strong>Frontend Developer</strong> – ABC Solutions 
+          (<time datetime="2023">2023</time> – Present)
+          <p>Designed and developed responsive user interfaces and enhanced overall website performance using HTML, CSS, and React.js.</p>
+        </li>
+        <li>
+          <strong>Intern Web Developer</strong> – Tech Innovators 
+          (<time datetime="2022">2022</time> – <time datetime="2023">2023</time>)
+          <p>Contributed to API integration, database optimization, and feature enhancements for client projects.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <address>
+        <p><strong>Email:</strong> <a href="mailto:sadaf@gmail.com">sadaf@gmail.com</a></p>
+        <p><strong>Phone:</strong> +123 456 7890</p>
+        <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/sadaf" target="_blank">linkedin.com/in/sadaf</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/Sadaf334" target="_blank">github.com/Sadaf334</a></p>
+      </address>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Send a Message</legend>
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" required><br><br>
+
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" required><br><br>
+
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="4" cols="40"></textarea><br><br>
+
+          <input type="submit" value="Send Message">
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <hr>
+    <p>&copy; <time datetime="2025">2025</time> Sadaf Fatima | All Rights Reserved</p>
+    <p><small>Last updated on <time datetime="2025-11-11">November 11, 2025</time></small></p>
+  </footer>
+
+</body>
+</html>
